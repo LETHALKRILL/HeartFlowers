@@ -5,6 +5,6 @@
     "minecraft:sunflower_plains",
     "minecraft:flower_forest"
   ],
-  "features": "heartflowers:heart_flower_patch",
+  "features": "heartflowers:heart_flower",
   "step": "vegetal_decoration"
 }

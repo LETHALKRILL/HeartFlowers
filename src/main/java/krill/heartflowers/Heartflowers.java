@@ -2,6 +2,7 @@ package krill.heartflowers;
 
 import com.mojang.logging.LogUtils;
 import krill.heartflowers.block.HeartFlowerBlock;
+import krill.heartflowers.item.HeartFlowerStemItem;
 import net.minecraft.client.Minecraft;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.world.effect.MobEffect;
@@ -56,7 +57,7 @@ public class Heartflowers {
     // Creates a new food item with the id "heartflowers:example_id", nutrition 1 and saturation 2
     public static final RegistryObject<Item> HEART_FLOWER_ITEM = ITEMS.register("heart_flower", () -> new BlockItem(HEART_FLOWER.get(), new Item.Properties().food(new FoodProperties.Builder().alwaysEat().nutrition(1).saturationMod(2f).build())));
 
-    public static final RegistryObject<Item> HEART_FLOWER_STEM_ITEM = ITEMS.register("heart_flower_stem", () -> new BlockItem(HEART_FLOWER.get(), new Item.Properties().food(new FoodProperties.Builder().alwaysEat().nutrition(1).saturationMod(2f).build())));
+    public static final RegistryObject<Item> HEART_FLOWER_STEM_ITEM = ITEMS.register("heart_flower_stem", () -> new HeartFlowerStemItem(HEART_FLOWER.get(), new Item.Properties().food(new FoodProperties.Builder().alwaysEat().nutrition(1).saturationMod(2f).build())));
 
 
     public Heartflowers() {

@@ -16,7 +16,7 @@ import net.minecraft.world.level.material.MapColor;
 import net.minecraft.world.level.material.PushReaction;
 
 public class HeartFlowerBlock extends FlowerBlock {
-    static final BooleanProperty BLOOMING = BooleanProperty.create("blooming");
+    public static final BooleanProperty BLOOMING = BooleanProperty.create("blooming");
     public HeartFlowerBlock() {
         super(MobEffects.REGENERATION, 2400, BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).noCollission().instabreak().sound(SoundType.GRASS).offsetType(BlockBehaviour.OffsetType.XZ).pushReaction(PushReaction.DESTROY));
         registerDefaultState(
