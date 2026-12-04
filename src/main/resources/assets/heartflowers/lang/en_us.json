@@ -1,4 +1,5 @@
 {
   "block.heartflowers.heart_flower": "Heart Blossom",
-  "item.heartflowers.heart_flower_stem": "Heart Blossom Stem"
+  "item.heartflowers.heart_flower_stem": "Heart Blossom Stem",
+  "subtitles.heartflowers.heart_flower_pickup": "Heart Blossom heals"
 }
