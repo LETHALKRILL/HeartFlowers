@@ -1,0 +1,6 @@
+{
+  "variants": {
+    "blooming=true":  { "model": "heartflowers:block/heart_flower" },
+    "blooming=false": { "model": "heartflowers:block/heart_flower_stem" }
+  }
+}

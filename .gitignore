@@ -1,0 +1,39 @@
+# gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# forge runs
+run/
+run-data/
+logs/
+crash-reports/
+
+# intellij
+.idea/
+out/
+*.iml
+*.ipr
+*.iws
+
+# eclipse
+bin/
+eclipse/
+.settings/
+.metadata/
+.classpath
+.project
+*.launch
+
+# vscode
+.vscode/
+
+# forge mdk
+forge*changelog.txt
+
+# os
+.DS_Store
+Thumbs.db
+desktop.ini
+
+tools/
