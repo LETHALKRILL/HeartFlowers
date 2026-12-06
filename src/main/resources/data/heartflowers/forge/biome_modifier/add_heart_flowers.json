@@ -1,10 +1,9 @@
 {
   "type": "forge:add_features",
-  "biomes": [
-    "minecraft:plains",
-    "minecraft:sunflower_plains",
-    "minecraft:flower_forest"
+  "biomes": "#minecraft:is_overworld",
+  "features": [
+    "heartflowers:heart_flower_single",
+    "heartflowers:heart_flower_cluster"
   ],
-  "features": "heartflowers:heart_flower",
   "step": "vegetal_decoration"
 }
